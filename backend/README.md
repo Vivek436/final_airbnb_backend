@@ -9,7 +9,7 @@ This project includes authentication, listing management (CRUD), and booking fun
 - **Frontend:** React, CSS
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB (Atlas)
-- **Authentication:** JWT
+- **Authentication:** JWt
 
 ---
 
