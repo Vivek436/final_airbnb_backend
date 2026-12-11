@@ -63,7 +63,14 @@ app.use("/api/booking", bookingRoute);
 app.get("/", (req, res) => {
   res.json({ message: "Airbnb Clone API is running!" });
 });
-
+// Render Health Check
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Airbnb backend is running",
+    timestamp: new Date().toISOString(),
+  });
+});
 // 404 handler
 app.use((req, res) => {
   res.status(404).json({ message: "Route not found" });
